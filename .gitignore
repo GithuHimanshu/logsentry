@@ -1,0 +1,13 @@
+.env*
+**/__pycache__/
+*.py[cod]
+
+backend/venv/
+backend/app/uploads/
+backend/uploads/
+backend/test_uploads/
+backend/app/*.log
+backend/app/*.pdf
+backend/app/*.docx
+backend/app/log
+backend/app/text
